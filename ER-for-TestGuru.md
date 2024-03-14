@@ -1,1 +1,1 @@
-![ER-диаграмма проекта TestGuru drawio](https://github.com/fedor-ches098/rails/assets/157490057/49259713-6494-4f2e-af6d-9ecf94beddf4)
+![ER-диаграмма проекта TestGuru drawio (1)](https://github.com/fedor-ches098/rails/assets/157490057/ea95af38-5593-4f74-a75a-50d85268c5ff)
